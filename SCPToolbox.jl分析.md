@@ -211,7 +211,7 @@ SCPToolbox.jl 是一个纯 Julia 包，其运行环境要求如下：
 
 ```bash
 # 1. 安装 Julia 1.7.1（需严格匹配版本）
-# 从 https://julialang.org/downloads/old/ 下载对应版本
+# 从 https://julialang.org/downloads/oldreleases/ 下载对应版本
 
 # 2. 克隆仓库
 git clone https://github.com/UW-ACL/SCPToolbox.jl.git
